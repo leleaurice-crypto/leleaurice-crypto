@@ -31,5 +31,6 @@ Je conçois aussi mes propres applications, en m'appuyant sur les outils d'intel
 
 ## 📫 Me contacter
 
+- Portfolio : [leleaurice-crypto.github.io](https://leleaurice-crypto.github.io)
 - E-mail : [leleaurice@gmail.com](mailto:leleaurice@gmail.com)
 - Site : [tafzone.com](https://tafzone.com)
